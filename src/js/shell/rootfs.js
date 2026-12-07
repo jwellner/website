@@ -57,6 +57,7 @@ apps:
     - loki
     - alloy
     - grafana              # with alerts for when a job fails at 3am
+    - goatcounter          # cookie-free stats for this site
 `,
     "todo.txt": `[x] move everything to GitOps
 [x] reach it all over Tailscale, close every port
