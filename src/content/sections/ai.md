@@ -1,15 +1,15 @@
 ---
 title: AI
 order: 2
-description: "How Jeroen Wellner works with AI: LLM features in production, open and local models, and a team of AI coding agents."
+description: "How Jeroen Wellner works with AI: LLM features in production, fine-tuned self-hosted classifiers, open models and a team of AI coding agents."
 ---
 ## AI
 
 What I do with AI, day to day:
 
 <dl>
-<dt>build</dt><dd>LLM features in production: persona-driven conversations, prompt and reasoning tuning, a second model as guardrail, retries and fallbacks when a provider goes down.</dd>
-<dt>models</dt><dd>Open models through OpenRouter, picked per job on quality, speed and cost: DeepSeek, Qwen and GLM.</dd>
+<dt>build</dt><dd>LLM features in production: persona-driven conversations, prompt and reasoning tuning, fine-tuned small models as in-cluster guardrails, and multi-provider traffic splitting with automatic failover.</dd>
+<dt>models</dt><dd>Open models through OpenRouter and DeepInfra (GLM, Qwen, DeepSeek, Mistral), picked per job on quality, speed and cost — plus fine-tuned Qwen3 (GGUF via llama.cpp) and ONNX classifiers self-hosted in Kubernetes.</dd>
 <dt>code</dt><dd>Frontier models for the code itself: mostly Claude Opus in Claude Code for writing it, and GPT-6 Astra in Codex for reviewing it. A local Qwen on my own hardware for cheap experiments.</dd>
 <dt>delegate</dt><dd>A team of coding agents: every pull request gets paired bug and security reviews, plus scheduled bug hunts, architecture reviews and weekly summaries.</dd>
 <dt>extend</dt><dd>Custom agent skills, plugins and MCP integrations to give agents access to cluster, metrics and data.</dd>
