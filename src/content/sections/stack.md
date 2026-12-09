@@ -14,8 +14,8 @@ Currently working with (updated December 2026):
 <dt>observe</dt><dd>Prometheus · Loki · Alloy · Grafana</dd>
 <dt>tune</dt><dd>PostgreSQL query &amp; index tuning · connection leaks · p95 latency · replicas</dd>
 <dt>mail</dt><dd>deliverability · SPF/DKIM/DMARC · Gmail Postmaster &amp; warm-up · bounce &amp; suppression · routing &amp; webhooks</dd>
-<dt>ai</dt><dd>OpenRouter · DeepInfra · llama.cpp (fine-tuned Qwen3) · ONNX · GLM · Qwen · DeepSeek · Mistral · MCP</dd>
-<dt>agents</dt><dd>Claude Code + Opus (coding) · Codex + GPT-6 Astra (review) · bb (orchestration, plugins, skills)</dd>
+<dt>ai</dt><dd>OpenRouter · DeepInfra · llama.cpp (fine-tuned decision model) · ONNX · GLM · Qwen · DeepSeek · Mistral · MCP</dd>
+<dt>agents</dt><dd>Claude Code + Opus · Antigravity + Gemini · Codex + GPT-6 Astra (review) · bb (orchestration, plugins, skills)</dd>
 </dl>
 
 This site ships the same way: tag, GitHub Actions builds the image, Flux rolls it out.
